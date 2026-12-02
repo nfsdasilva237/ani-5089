@@ -1,0 +1,5 @@
+Source lue : Cours-NKRHI-NKRenderer/Cours-NKRHI-NKRenderer/MaSalle/etapes/etape5_salle.cpp (357 lignes).
+
+Ma question : comment la scene 3D arrive-t-elle dans la fenetre sans que les deux renderers se disputent la presentation ?
+
+Le chemin que j'ai suivi : nkmain cree la fenetre et le device. Il initialise un renderer d'ecran 2D et une cible hors ecran, puis un renderer de scene 3D dont la cible couleur est la texture hors ecran. A chaque image, le renderer 3D construit et execute le graphe sur le command buffer de l'ecran. Ensuite le renderer 2D dessine la texture de la cible hors ecran dans la fenetre. Le renderer d'ecran appelle Present et termine l'image. Le commentaire precise que les passes imbriquees sont interdites.

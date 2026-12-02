@@ -1,0 +1,3 @@
+Source lue : Cours-NKRHI-NKRenderer/Cours-NKRHI-NKRenderer/MaSalle/etapes/etape5_salle.cpp (357 lignes).
+
+Ce que l'en-tete annonce : ce fichier construit une salle 3D avec des dimensions reelles, une camera fixe et une sortie visualisable. Les inclusions montrent qu'il s'appuie sur NKWindow, NKRHI et NKRenderer, notamment les outils 2D, 3D et de rendu hors ecran. L'entree de l'application est nkmain.

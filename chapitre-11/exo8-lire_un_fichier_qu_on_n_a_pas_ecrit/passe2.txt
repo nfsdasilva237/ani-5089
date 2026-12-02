@@ -1,0 +1,3 @@
+Source lue : Cours-NKRHI-NKRenderer/Cours-NKRHI-NKRenderer/MaSalle/etapes/etape5_salle.cpp (357 lignes).
+
+Ce que ce fichier expose : aucune API publique declaree pour d'autres fichiers. Les fonctions auxiliaires sont dans une portee privee ou statiques. Le point d'entree nkmain est fourni au lanceur via le mecanisme d'enregistrement de l'application. Le fichier depend des interfaces de fenetre, de device et de renderer; il leur passe les commandes et ressources necessaires. Il produit aussi panneau/captures d'image et les messages de diagnostic.

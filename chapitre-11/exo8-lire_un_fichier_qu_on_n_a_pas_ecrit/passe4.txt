@@ -1,0 +1,7 @@
+Source lue : Cours-NKRHI-NKRenderer/Cours-NKRHI-NKRenderer/MaSalle/etapes/etape5_salle.cpp (357 lignes).
+
+Decision 1 : le commentaire des lignes 183-200 justifie deux renderers et une cible hors ecran. Cela permet de relire et capturer l'image, et prepare plusieurs cibles sans changer le code plus tard.
+
+Decision 2 : le commentaire de la ligne 199 interdit de changer la cible finale a chaque image, car cela reconstruit le graphe de rendu. Garder un renderer par cible evite ce travail dans la boucle.
+
+Decision 3 : le commentaire des lignes 277-279 dit de rejouer ResetFrame en mode partage. L'oublier melangerait les tampons uniformes entre images. Cette reinitialisation preserve un etat propre a chaque trame.
