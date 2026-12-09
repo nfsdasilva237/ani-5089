@@ -1,0 +1,5 @@
+Ce qui etait double : la version fautive mettait la mise à jour de scène et du mouvement dans la boucle des deux yeux. Elle appliquait deux fois le pas de temps ; à 72 images par seconde, la position avançait deux fois plus vite.
+
+Ce que la correction a rendu : la mise à jour de scène passe une fois avant la boucle des yeux. Le compteur scene passe de 2 à 1 et le mouvement retrouve sa vitesse attendue. Les relevés fournis sont une simulation déterministe, pas des mesures matérielles.
+
+Comment je l'ai vu sans mesurer : un objet mobile traverse la pièce trop vite dans la version fautive. Dans la version corrigée, il parcourt environ la moitié de la distance au même nombre de trames. La capture jointe est un schéma explicatif, pas une capture du moteur.

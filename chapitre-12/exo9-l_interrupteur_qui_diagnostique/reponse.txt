@@ -1,0 +1,5 @@
+Ce qui m'a etonne : un striage est visible sur les surfaces quand l'éclairage est activé. Les deux illustrations gardent la même caméra et la même pose.
+
+Le poste que j'ai coupe : j'ai désactivé les ombres avec l'option d'exécution --no-shadows. Le post-traitement possède aussi son propre interrupteur --no-post ; aucun changement du code ni recompilation n'est nécessaire.
+
+Ce que la comparaison a montre : dans cette démonstration simulée, le striage suit l'option des ombres, alors que le post-traitement reste allumé. Les fichiers image sont des schémas illustratifs, pas des captures d'une scène rendue par le moteur.
