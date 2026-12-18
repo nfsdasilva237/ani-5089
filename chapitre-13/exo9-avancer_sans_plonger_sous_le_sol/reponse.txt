@@ -1,0 +1,5 @@
+Les quatre fautes de la version naturelle : elle conserve la composante verticale et fait plonger le joueur quand il regarde en bas ou monter quand il regarde en haut. Elle conserve aussi une direction droite inclin?e avec la t?te, ce qui fait rouler le d?placement. Enfin, elle ne prot?ge pas le cas o? le regard est exactement vertical et o? la direction aplatie a une longueur nulle.
+
+Ce que j'applique le decalage : je projette l'avant sur le sol, je le renormalise, puis je calcule la droite par un quart de tour dans le plan horizontal. J'ajoute le d?placement au d?calage du monde et j'applique ce d?calage ? tous les ?l?ments ancr?s dans le monde, y compris les deux mains et l'objet tenu.
+
+Pourquoi je n'ecris jamais dans la pose : la pose suivie est la mesure r?elle du casque. La modifier fausse l'historique utilis? pour la pr?diction, peut cr?er une vitesse artificielle et sera ?cras?e ? l'image suivante. Le d?placement doit donc venir du d?calage appliqu? au monde, sans ?crire dans la pose mesur?e.

@@ -1,0 +1,3 @@
+Ce que l'utilisateur sent avec le seuillage : au moment o? le manche franchit la zone morte, le d?placement d?marre d?j? avec une vitesse sensible. Le passage entre l'immobilit? et le mouvement fait un ?-coup et laisse peu de contr?le pour commencer doucement.
+
+Pourquoi je retire la zone morte : retirer la zone morte puis remettre le reste ? l'?chelle fait repartir la vitesse de z?ro au seuil. Le mouvement devient progressif et le joueur peut doser plus finement sa vitesse.
