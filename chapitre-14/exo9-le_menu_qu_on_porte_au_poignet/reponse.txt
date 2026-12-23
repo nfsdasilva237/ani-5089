@@ -1,0 +1,5 @@
+Mon seuil de produit scalaire : j'affiche le menu au-dessus de 0,75. Ce seuil demande que la paume soit tourn?e vers le visage, et le menu dispara?t quand le poignet est baiss?.
+
+Pourquoi j'emploie la pose de visee : AIM_POSE d?crit la direction que la main vise. GRIP_POSE d?crit la paume et ferait partir le rayon de pointage dans une direction inattendue.
+
+Ce que j'ai ajoute pour qu'on ne rate pas les boutons : un rayon visible de trois m?tres, des cibles dimensionn?es ? 150 centi?mes de degr? et une br?ve vibration au survol. Les images sont des emplacements de capture ? remplacer par des captures r?elles.

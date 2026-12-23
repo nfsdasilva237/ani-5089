@@ -1,0 +1,6 @@
+position : 0.5, bloques : 3, occlusion : 1000, volume : 0
+position : 1.5, bloques : 3, occlusion : 1000, volume : 0
+position : 1.75, bloques : 2, occlusion : 666, volume : 267
+position : 2, bloques : 1, occlusion : 333, volume : 533
+position : 2.5, bloques : 0, occlusion : 0, volume : 800
+position : 3, bloques : 2, occlusion : 666, volume : 267

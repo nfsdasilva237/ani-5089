@@ -1,0 +1,5 @@
+Ma hauteur de lettre : 13 mm, calculee a 75 cm avec la regle distance / 57. Je garde cette hauteur aux trois positions.
+
+A quelle distance ca cesse d'etre lisible : le calcul donne environ 20 pixels a 75 cm, 10 pixels a 1,5 m et 5 pixels a 3 m. La lecture cesse donc d'etre confortable autour de 1,5 m et le panneau est illisible a 3 m.
+
+Ce que j'ai supprime du texte : j'ai garde seulement l'accueil et les deux commandes utiles, en moins de cent caracteres. Les PNG fournis sont des emplacements de capture, pas des images prises dans l'application.

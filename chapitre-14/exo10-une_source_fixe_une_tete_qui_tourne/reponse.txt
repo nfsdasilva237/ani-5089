@@ -1,0 +1,5 @@
+Ce qui se passe a 90 et a 270 degres : le son passe derri?re l'auditeur et les gains gauche/droite reviennent proches de l'?quilibre. La source reste fixe dans la pi?ce ; c'est l'orientation de la t?te qui change le rep?re d'?coute.
+
+Ce que le passe-bas ajoute au volume : l'occlusion baisse le niveau et att?nue aussi les aigus, ce qui donne une impression de son filtr? derri?re le mur au lieu d'un simple son moins fort.
+
+Ce que j'entends si j'oublie l'orientation : les gains ne varient plus avec le lacet, donc le son semble coll? au m?me c?t? de la t?te au lieu de rester ? la fen?tre. Le fichier avant.png est un emplacement de capture ? remplacer par l'image de la sc?ne.
